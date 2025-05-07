@@ -1,0 +1,1 @@
+VoxelFab is a browser 3D thing that makes weird shapes grow. Mostly fractals. It uses sliders and AI textures and stuff. Inspired by coral and tree junk and maybe brains or whatever. You can mess with it in real time, rotate it, morph it, slap a texture on it.
